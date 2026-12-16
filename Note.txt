@@ -3,3 +3,5 @@ Add sth
 Add another
 
 first commit in feature branch
+
+new line by feature branch
