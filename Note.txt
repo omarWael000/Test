@@ -3,10 +3,8 @@ Add sth (updated)
 Add another
 
 first commit in feature branch
-<<<<<<< HEAD
 
 new line by feature branch
 
 another new line by feature branch
-=======
->>>>>>> main
+
